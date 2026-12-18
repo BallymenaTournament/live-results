@@ -92,8 +92,8 @@ async function refreshResults(){
         const suffix='?t='+Math.floor(Date.now()/30000);
 
         const replies=await Promise.allSettled([
-            loadResults('https://raw.githubusercontent.com/jmcquoid01/live-results/main/results.json'+suffix),
-            loadResults('https://jmcquoid01.github.io/live-results/results.json'+suffix)
+            loadResults('https://raw.githubusercontent.com/BallymenaTournament/live-results/main/results.json'+suffix),
+            loadResults('https://BallymenaTournament.github.io/live-results/results.json'+suffix)
         ]);
 
         const available=replies
